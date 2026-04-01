@@ -1,0 +1,69 @@
+{
+  "iceCreams": [
+    {
+      "flavour": "Vanilla Delight",
+      "description": "Classic creamy vanilla ice cream made with real vanilla beans.",
+      "toppings": ["Chocolate Syrup", "Almonds", "Cherries"],
+      "price": "$3.50",
+      "image": "https://images.unsplash.com/photo-1563805042-7684c019e1cb",
+      "ingredients": [
+        { "name": "Milk", "quantity": "200ml" },
+        { "name": "Cream", "quantity": "100ml" },
+        { "name": "Sugar", "quantity": "50g" },
+        { "name": "Vanilla Extract", "quantity": "5ml" }
+      ]
+    },
+    {
+      "flavour": "Chocolate Heaven",
+      "description": "Rich and smooth chocolate ice cream for true chocolate lovers.",
+      "toppings": ["Chocolate Chips", "Brownie Bits", "Whipped Cream"],
+      "price": "$4.00",
+      "image": "https://images.unsplash.com/photo-1570197788417-0e82375c9371",
+      "ingredients": [
+        { "name": "Milk", "quantity": "200ml" },
+        { "name": "Cream", "quantity": "120ml" },
+        { "name": "Cocoa Powder", "quantity": "40g" },
+        { "name": "Sugar", "quantity": "60g" }
+      ]
+    },
+    {
+      "flavour": "Strawberry Bliss",
+      "description": "Fresh strawberry ice cream with real fruit chunks.",
+      "toppings": ["Strawberry Syrup", "Sprinkles", "Mint Leaves"],
+      "price": "$3.80",
+      "image": "https://images.unsplash.com/photo-1497034825429-c343d7c6a68f",
+      "ingredients": [
+        { "name": "Milk", "quantity": "200ml" },
+        { "name": "Cream", "quantity": "100ml" },
+        { "name": "Strawberries", "quantity": "80g" },
+        { "name": "Sugar", "quantity": "50g" }
+      ]
+    },
+    {
+      "flavour": "Mango Magic",
+      "description": "Refreshing mango ice cream made with ripe mango pulp.",
+      "toppings": ["Mango Cubes", "Coconut Flakes"],
+      "price": "$3.60",
+      "image": "https://images.unsplash.com/photo-1560008581-09826d1de69e",
+      "ingredients": [
+        { "name": "Milk", "quantity": "200ml" },
+        { "name": "Cream", "quantity": "100ml" },
+        { "name": "Mango Pulp", "quantity": "90g" },
+        { "name": "Sugar", "quantity": "45g" }
+      ]
+    },
+    {
+      "flavour": "Butterscotch Crunch",
+      "description": "Butterscotch flavored ice cream with crunchy caramel bits.",
+      "toppings": ["Caramel Sauce", "Crunchy Praline"],
+      "price": "$4.20",
+      "image": "https://images.unsplash.com/photo-1580915411954-282cb1b0d780",
+      "ingredients": [
+        { "name": "Milk", "quantity": "200ml" },
+        { "name": "Cream", "quantity": "120ml" },
+        { "name": "Butter", "quantity": "30g" },
+        { "name": "Brown Sugar", "quantity": "60g" }
+      ]
+    }
+  ]
+}
